@@ -56,7 +56,7 @@ To run this project locally, follow these steps:
 1. Clone the repository to your local machine using this command:
 
    ```shell
-   git clone https://github.com/DeepakSilaych/ipl-win-predictor.git
+   git clone [https://github.com/Sourav-Choudhary/ipl-win-prediction]
    ```
 
 2. Navigate to the project directory:
@@ -90,3 +90,4 @@ To make predictions, provide the current match situation including team performa
 If you'd like to contribute to this project or have suggestions for improvement, please feel free to submit issues or pull requests on [GitHub](https://github.com/DeepakSilaych/ipl-win-predictor).
 
 Thank you for exploring the "IPL Win Predictor"! We hope this tool assists your IPL match predictions. 🏏🌟
+
